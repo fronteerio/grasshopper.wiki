@@ -6,7 +6,7 @@ First, **Clients**. An OAuth **Client** is an entity that is created ahead of ti
 
 These instructions are written in terms of requests that need to be made against the Grasshopper REST API in order for an administrator of an application to create an access token that can be used to perform requests on behalf of another user.
 
-1. Create a client
+### 1. Create a client
 
 In order to grant an access token, you must grant it to a Client. If the Client you intend to use already exists, skip to step #2.
 
@@ -14,7 +14,7 @@ A client can be created by issuing a POST request to `/api/auth/oauth/client` wi
 
 The display name is the name that will be shown for the client in any UI's. The redirect URI will be discussed in the next step. The response of the request will contain the client, including the client's ID and secret that was generated for it. The ID and secret together are considered the **client credentials**.
 
-2. Grant an Authorization Code
+### 2. Grant an Authorization Code
 
 Now that you have a Client that has an ID and a secret, the next step is to grant an authorization code. An authorization code is a temporary key that indicates a user's intent to allow a client to have an access token. This is **NOT** an access token. In Grasshopper, the authorization code expires in 15 minutes.
 
@@ -26,7 +26,7 @@ The `redirect=false` parameter impacts the response method. If `true` (or unspec
 
 Once this authorization code is obtained, a client can **exchange** it for an access token within 15 minutes.
 
-3. Exchange for an Access Token
+### 3. Exchange for an Access Token
 
 Now that we have an authorization code, it can be exchanged for an access token by the Client. The request to exchange for an access token does not need a user session, instead the **client credentials** are used for authentication (Client ID and secret). To exchange for an access token, perform a POST request to `/api/auth/oauth/exchange` with body: `grant_type=authorization_code&code=<authorization code>&redirect_uri=<client redirect uri>&client_id=<client id>&client_secret=<client secret>`.
 
@@ -40,7 +40,7 @@ Note that the access token **does not expire**, however it can be deleted in ord
 
 Now that we have an access token, we can use it to perform requests on half of the user.
 
-4. Using an Access Token
+### 4. Using an Access Token
 
 To use the access token, simply add the following header to requests that your Client makes:
 
