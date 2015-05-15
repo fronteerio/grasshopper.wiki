@@ -11,14 +11,16 @@ For example assume that the following organisations want to use Grasshopper:
 
 They can share 1 set of infrastructure who will service both universities (and many more)
 In the above example, the University of Springfield and Hudson University are `Tenant`s. The timetable and talks applications are `App`s. The following diagrams shows how this looks like:
-![](https://cldup.com/NZtGkCHsjT-3000x3000.png)
+![](https://cldup.com/1011ZNnkh3.thumb.png)
 
 Each application should have its own hostname. This means that the following URLs should all point to the same Grasshopper instance:
 - timetable.springfield.edu
 - timetable.hudson.edu
 - talks.hudson.edu
 
-Grasshopper is able to connect incoming HTTP requests to the correct application and return the appropriate data/UI.
+In addition to the tenant's application hostnames, Grasshopper also needs hostnames for the global administration UI and for the Shibboleth SP (see below). This is something that tenants don't have to think about and is only an infrastructure issue.
+
+Grasshopper is able to connect incoming HTTP requests to the correct application and return the appropriate data.
 
 # Authentication
 
@@ -28,7 +30,9 @@ Grasshopper supports two methods of authentication:
 Users log in by providing a username and password
 
 ## Shibboleth authentication
-The application integrates with the organisation's Shibboleth Identity Provider. This means no user accounts need to be created in Grasshopper and the organisation retains control over usernames and passwords.
+The application integrates with the tenant's Shibboleth Identity Provider. This means no user accounts need to be created in Grasshopper and the organisation retains control over usernames and passwords.
+
+The grasshopper's Service Provider only needs to be registered with the tenant's Shibboleth Identity Provider.
 
 # REST APIs
 
@@ -98,3 +102,15 @@ Grasshopper distinguishes the following roles:
  - Application administrator
  - Organisational editor
  - Application user ("regular user")
+
+1. Global administrator
+This is typically someone who manages the infrastructure and is able to create new tenants and applications. Organisations don't get these rights.
+
+2. Application administrator
+Typically this is someone who works at a helpdesk within the organisation and is supporting their students and faculty.
+
+3. Organisational editor
+This is someone who has been given edit rights to manage certain organisational units. In the case of a timetable application, this could be a departmental administrator tasked with updating the timetable for one of their courses.
+
+4. Application user ("regular user")
+These are users who can log onto the application, browse the available data and add series to their calendar. They don't have any rights to edit data and are considered to explore the available data.
