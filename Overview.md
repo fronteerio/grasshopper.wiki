@@ -27,10 +27,10 @@ Grasshopper is able to connect incoming HTTP requests to the correct application
 Grasshopper supports two methods of authentication:
 
 ## Local authentication
-Users log in by providing a username and password
+Users log in by providing a username and password. The usernames and passwords are stored in the Grasshopper database.
 
 ## Shibboleth authentication
-The application integrates with the tenant's Shibboleth Identity Provider. This means no user accounts need to be created in Grasshopper and the organisation retains control over usernames and passwords.
+The application integrates with the tenant's Shibboleth Identity Provider. This means no user accounts need to be created in Grasshopper, the organisation retains control over usernames and passwords and can come and go as they please.
 
 The grasshopper's Service Provider only needs to be registered with the tenant's Shibboleth Identity Provider.
 
