@@ -6,3 +6,6 @@ User interfaces are built on top of these APIs. See https://github.com/fronteeri
 
 The REST API authentication re-uses the session that a user established when logging in through one of the authentication strategies ("local" or Shibboleth). It's also able to authenticate using OAuth. See the [OAuth page](https://github.com/fronteerio/grasshopper/wiki/OAuth) for more information.
 
+### Example videos
+ - [Changing the name of a course](https://s3-eu-west-1.amazonaws.com/fronteer-grasshopper/videos/2015-07-20_0836-change-tripos-name.swf)
+ - [Adding a new course with a part](https://s3-eu-west-1.amazonaws.com/fronteer-grasshopper/videos/2015-07-20_0845-add-new-parts.swf)
