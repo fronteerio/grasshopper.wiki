@@ -47,3 +47,20 @@ Now that we have an access token, we can use it to perform requests on half of t
 To use the access token, simply add the following header to requests that your Client makes:
 
 `Authorization: Bearer <token>`
+
+For example:
+
+Getting your own user information:
+```bash
+curl -H "Authorization: Bearer PSzrQ0ZveUImF....H06x1jCXprnGvDfTBWUM" https://2015-16.timetable.cam.ac.uk/api/me | python -mjson.tool
+```
+
+Getting all the parts in the system:
+```bash
+curl -H "Authorization: Bearer PSzrQ0ZveUImF....H06x1jCXprnGvDfTBWUM" "https://2015-16.timetable.cam.ac.uk/api/orgUnit?type=part" | python -mjson.tool
+```
+
+Getting all the parts in the system but add whether you can manage them:
+```bash
+curl -H "Authorization: Bearer PSzrQ0ZveUImF....H06x1jCXprnGvDfTBWUM" "https://2015-16.timetable.cam.ac.uk/api/orgUnit?type=part&includePermissions=true" | python -mjson.tool
+```
