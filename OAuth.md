@@ -44,4 +44,4 @@ Now that we have an access token, we can use it to perform requests on half of t
 
 To use the access token, simply add the following header to requests that your Client makes:
 
-`Authentication: Bearer <token>`
+`Authorization: Bearer <token>`
