@@ -32,6 +32,8 @@ Now that we have an authorization code, it can be exchanged for an access token 
 
 The `grant_type` parameter must be `authorization_code` as that is all Grasshopper currently supports. The `code` parameter is the authorization code that was granted in Step #2. The `redirect_uri` **MUST** match the client's configured Redirect URI. The `client_id` and `client_secret` are the **client credentials** that authenticate the request.
 
+**Make sure you are doing this request on the application the client is created for and NOT on the global admin**
+
 The response of this request will be of the form:
 
 `{'access_token': '<access token>'}`
