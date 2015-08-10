@@ -52,15 +52,15 @@ For example:
 
 Getting your own user information:
 ```bash
-curl -H "Authorization: Bearer PSzrQ0ZveUImF....H06x1jCXprnGvDfTBWUM" https://2015-16.timetable.cam.ac.uk/api/me | python -mjson.tool
+curl -H "Authorization: Bearer PSzrQ0ZveUImF..." https://2015-16.timetable.cam.ac.uk/api/me | python -mjson.tool
 ```
 
 Getting all the parts in the system:
 ```bash
-curl -H "Authorization: Bearer PSzrQ0ZveUImF....H06x1jCXprnGvDfTBWUM" "https://2015-16.timetable.cam.ac.uk/api/orgUnit?type=part" | python -mjson.tool
+curl -H "Authorization: Bearer PSzrQ0ZveUImF..." "https://2015-16.timetable.cam.ac.uk/api/orgUnit?type=part" | python -mjson.tool
 ```
 
 Getting all the parts in the system but add whether you can manage them:
 ```bash
-curl -H "Authorization: Bearer PSzrQ0ZveUImF....H06x1jCXprnGvDfTBWUM" "https://2015-16.timetable.cam.ac.uk/api/orgUnit?type=part&includePermissions=true" | python -mjson.tool
+curl -H "Authorization: Bearer PSzrQ0ZveUImF..." "https://2015-16.timetable.cam.ac.uk/api/orgUnit?type=part&includePermissions=true" | python -mjson.tool
 ```
