@@ -1,0 +1,3 @@
+ - [Changing the name of a course](https://s3-eu-west-1.amazonaws.com/fronteer-grasshopper/videos/2015-07-20_0836-change-tripos-name.swf)
+ - [Adding a new course with a part](https://s3-eu-west-1.amazonaws.com/fronteer-grasshopper/videos/2015-07-20_0845-add-new-parts.swf)
+ - [User permissions](https://s3-eu-west-1.amazonaws.com/fronteer-grasshopper/videos/2015-08-12_1406-user-permissions.swf)
