@@ -40,7 +40,7 @@ For example, a course *with* a subject could be modelled as such:
           * Thursday Oct 27 (`event`)
 
 Most courses don't need subjects however and can be modelled like so:
-* Archeology `(course)`
+* Archaeology `(course)`
   * MPhil `(part)`
     * GO1. Research Skills `(module)`
       * Field trip skills `(series)`
