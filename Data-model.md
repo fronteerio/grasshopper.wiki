@@ -28,7 +28,7 @@ For example, the timetable application has identified the following *types* of o
 These organisational units all nest into each other. Meaning that a course can have multiple subjects, a subject can have multiple parts and a part can have multiple modules.
 
 For example, a course *with* a subject could be modelled as such:
-* Asian and Middle Eastern studies (`course`)
+* Asian and Middle Eastern Studies (`course`)
   * Chinese Studies (`subject`)
     * Part IA (`part`)
       * C.4 Modern Chinese Translation and writing (`module`)
