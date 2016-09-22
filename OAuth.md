@@ -10,7 +10,7 @@ These instructions are written in terms of requests that need to be made against
 
 In order to grant an access token, you must grant it to a Client. If the Client you intend to use already exists, skip to step #2.
 
-A client can be created by issuing a POST request to `/api/auth/oauth/client` with body: `displayName=<display name>&redirectUri=<redirect uri>` as an administrator user.
+A client can be created by issuing a POST request to `/api/auth/oauth/client` with body: `displayName=<display name>&redirectUri=<redirect uri>&app=<app id>` as an administrator user.
 
 The display name is the name that will be shown for the client in any UI's. The redirect URI will be discussed in the next step. The response of the request will contain the client, including the client's ID and secret that was generated for it. The ID and secret together are considered the **client credentials**.
 
