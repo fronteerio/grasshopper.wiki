@@ -35,7 +35,11 @@ Andrew Alexander,aa233@cam.ac.uk,aa233@cam.ac.uk
 
 3. Curl the CSV file
     1. Sign in as an admin and create a cookie jar
+    ```
     curl -v --cookie-jar jar.txt https://admin.grasshopper.fronteer.io/api/auth/login -d "username=administrator" -d "password=...." -e "/"
+    ```
 
     2. Upload the CSV file
+    ```
     curl --cookie jar.txt --cookie-jar jar.txt -Ffile=@clean_users.csv -Fapp=5 -FauthenticationStrategy=shibboleth -e / https://admin.grasshopper.fronteer.io/api/users/import
+    ```
